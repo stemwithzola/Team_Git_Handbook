@@ -101,3 +101,24 @@ git log --oneline
 ```
 
 The main steps are to check the project, review the changes, stage the correct files, create a meaningful commit, and confirm the commit in the project history. Following this workflow keeps changes organized and makes collaboration easier.
+## A Simple Daily Workflow
+
+A good Git workflow starts by checking the current status of the project.
+
+The `git diff` command helps you review the changes before committing them.
+
+After reviewing the changes, stage the file you want to save.
+
+Create a commit with a clear message that explains what you changed.
+
+Finally, use `git log --oneline` to confirm that the commit was created.
+
+### Example
+
+```bash
+git status
+git diff
+git add docs/basic-commands.md
+git commit -m "Describe the completed change"
+git log --oneline
+```
