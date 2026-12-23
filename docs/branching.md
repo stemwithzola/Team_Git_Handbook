@@ -13,7 +13,7 @@ developing applications. It also requires ethical behavior,
 professional responsibility, and adherence to established
 quality standards. Software professionalism and accreditation
 help ensure that software engineers have the knowledge,
-skills,and values necessary to develop reliable and
+skills, and values necessary to develop reliable and
 trustworthy software systems.
 
 ## 2. Software Professionalism
@@ -86,7 +86,7 @@ Software professionalism and accreditation complement
 each other in developing competent and responsible
 software engineers. Accreditation promotes quality
 education, while professionalism encourages ethical
-decision-making, continuous learning,and the development
+decision-making, continuous learning, and the development
 of reliable software that benefits society.
 
 ## References
