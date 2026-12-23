@@ -72,7 +72,14 @@ These practices demonstrate accountability, teamwork,
 respect for others' work, and commitment to software
 quality. They also allow team members to identify and
 correct mistakes before integrating their contributions.
+### Comparison Between Professionalism and Accreditation
 
+| Aspect | Professionalism | Accreditation |
+|---|---|---|
+| Focus | Individual conduct and competence | Educational program quality |
+| Purpose | Promote ethical and responsible practices | Ensure established educational standards are met |
+| Responsibility | Software engineers | Accrediting organizations |
+| Example | Protecting confidential user data | ABET evaluating an engineering program |
 ## 5. Conclusion
 
 Software professionalism and accreditation complement
