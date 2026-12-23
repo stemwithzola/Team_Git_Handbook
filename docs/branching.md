@@ -4,7 +4,7 @@
 
 ID No: ets 1789/18.
 
-**Role:** Member 3 – Contributore
+**Role:** Member 3 – Contributor
 
 ## 1. Introduction
 
@@ -86,7 +86,7 @@ Software professionalism and accreditation complement
 each other in developing competent and responsible
 software engineers. Accreditation promotes quality
 education, while professionalism encourages ethical
-decision-making, continuous learning, and the development
+decision-making, continuous learning,and the development
 of reliable software that benefits society.
 
 ## References
