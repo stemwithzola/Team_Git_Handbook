@@ -2,7 +2,7 @@
 
 **Prepared by:** Yonatan Dawit Zewude.
 
-ID No: ets 1789/18
+ID No: ets 1789/18.
 
 **Role:** Member 3 – Contributor
 
@@ -13,7 +13,7 @@ developing applications. It also requires ethical behavior,
 professional responsibility, and adherence to established
 quality standards. Software professionalism and accreditation
 help ensure that software engineers have the knowledge,
-skills, and values necessary to develop reliable and
+skills,and values necessary to develop reliable and
 trustworthy software systems.
 
 ## 2. Software Professionalism
