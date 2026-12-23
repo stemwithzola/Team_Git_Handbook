@@ -122,3 +122,9 @@ git add docs/basic-commands.md
 git commit -m "Describe the completed change"
 git log --oneline
 ```
+## Undoing a staged change
+
+If you accidentally stage a file, you can remove it from the staging area without deleting the file. This allows you to correct the files before committing.
+
+```bash
+git restore --staged docs/basic-commands.md
