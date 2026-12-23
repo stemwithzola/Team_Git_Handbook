@@ -28,3 +28,5 @@ Check whether you have uncommitted changes:
 ```bash
 git status
 ```
+
+yordanos Gosa ets1803/18
