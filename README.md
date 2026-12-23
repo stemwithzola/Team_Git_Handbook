@@ -6,4 +6,6 @@ Team members
 
 3. Member 3 (contributor)-------------Yonatan Dawit Zewude-------------ETS1789/18
 
+4. Member 4 (contributor)-------------Zerihun Tena----------------------ETS1835/18
+
 5. Member 5 (Contributor)---------------------Yordanos Gosa--------------------Ets1803/18
