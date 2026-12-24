@@ -1,6 +1,6 @@
 Team members
 
-1. Member 1 (Maintainer) -----------------Zelalelm Teshome------------------------ETS1830/18
+1. Member 1 (Maintainer) -----------------Zelalem Teshome------------------------ETS1830/18
 
 2. Member 2(Contributor)------------------Zetseat Yeheyes--------------------------Ets1838/18
 
