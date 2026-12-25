@@ -1,8 +1,8 @@
 # Software Professionalism and Accreditation
 
-**Prepared by:** Yonatan Dawit Zewude 
+**Prepared by:** Yonatan Dawit Zewude.
 
-ID No: ets 1789/18
+ID No: ets 1789/18.
 
 **Role:** Member 3 – Contributor
 
